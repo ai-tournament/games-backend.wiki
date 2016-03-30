@@ -34,3 +34,11 @@ O estado do jogo deverá conter os seguintes campos por padrão:
 5. Estado da partida (iniciada, em andamento, finalizada, vencedor).
 6. Jogador esperado.
 
+Endpoints:
+
+GET: /raiz/listar-jogos
+GET: /raiz/{id-do-jogo}
+POST: /raiz/{id-do-jogo}/iniciar-partida
+POST: /raiz/{id-do-jogo/{id-da-partida}/entrar-na-partida
+POST: /raiz/{id-do-jogo/{id-da-partida}/jogar
+GET: /raiz/{id-do-jogo/{id-da-partida}
