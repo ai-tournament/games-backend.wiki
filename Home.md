@@ -25,3 +25,12 @@ Fluxo Backend.
 
 ... continua nesse loop enquanto o estado do jogo for diferente de finalizado.
 
+O estado do jogo deverá conter os seguintes campos por padrão:
+
+1. Id do jogo.
+2. Id da partida.
+3. Id do jogador 1.
+4. Id do jogador 2.
+5. Estado da partida (iniciada, em andamento, finalizada, vencedor).
+6. Jogador esperado.
+
