@@ -8,8 +8,8 @@ MVP2 -> Frontend para renderização do jogo.
 
 Fluxo
 
-1) Jogador realiza requisição para listar jogos existentes.
-2) API retorna a lista de jogos existentes.
+1. Jogador realiza requisição para listar jogos existentes.
+2. API retorna a lista de jogos existentes.
 3) Jogador realiza requisição para detalhar regras e comandos disponíveis para um jogo específico.
 4) API retorna os detalhes do jogo selecionado.
 5) Jogador realiza requisição para iniciar uma partida informando o id do tipo de jogo.
