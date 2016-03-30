@@ -1,0 +1,26 @@
+Welcome to the games-backend wiki!
+
+Roadmap
+
+MVP1 -> Somente a engine do jogo (backend).
+
+MVP2 -> Frontend para renderização do jogo.
+
+Fluxo
+
+1) Jogador realiza requisição para listar jogos existentes.
+2) API retorna a lista de jogos existentes.
+3) Jogador realiza requisição para detalhar regras e comandos disponíveis para um jogo específico.
+4) API retorna os detalhes do jogo selecionado.
+5) Jogador realiza requisição para iniciar uma partida informando o id do tipo de jogo.
+6) API retorna id da partida, id do primeiro jogador e estado inicial do jogo.
+7) Segundo jogador realiza requisição para entrar na partida.
+8) API retorna id do segundo jogador e estado inicial do jogo.
+9) Primeiro jogador realiza requisição com a ação desejada.
+10) API retorna o estado do jogo após a ação ser executada.
+11) Segundo jogador realiza requisição com o estado atual do jogo.
+12) API retorna o estado do jogo.
+13) Segundo jogador realiza requisição com a ação a ser executada.
+14) API retorna o estado do jogo.
+... continua nesse loop enquanto o estado do jogo for diferente de finalizado.
+
