@@ -36,14 +36,14 @@ O estado do jogo deverá conter os seguintes campos por padrão:
 
 Endpoints:
 
-GET: /raiz/listar-jogos
+GET: /games/
 
-GET: /raiz/{id-do-jogo}
+GET: /games/{id-do-jogo}
 
-POST: /raiz/{id-do-jogo}/iniciar-partida
+POST: /games/{id-do-jogo}/iniciar-partida
 
-POST: /raiz/{id-do-jogo/{id-da-partida}/entrar-na-partida
+POST: /games/{id-do-jogo/{id-da-partida}/entrar-na-partida
 
-POST: /raiz/{id-do-jogo/{id-da-partida}/jogar
+POST: /games/{id-do-jogo/{id-da-partida}/apply-move
 
-GET: /raiz/{id-do-jogo/{id-da-partida}
+GET: /games/{id-do-jogo/{id-da-partida}
